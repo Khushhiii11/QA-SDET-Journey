@@ -1,0 +1,19 @@
+Warning: truncated output (original token count: 110)
+Total output lines: 19
+
+{
+    "name":  "cityflo-qa-assignment",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "index.js",
+    "scripts":  {
+                    "test":  "playwright test"
+              …10 tokens truncated…       ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "devDependencies":  {
+                            "@playwright/test":  "^1.65.2"
+                        }
+}
+
