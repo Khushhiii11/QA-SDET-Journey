@@ -1,0 +1,6 @@
+auth.json
+playwright-report/
+test-results/
+*.har
+*.zip
+
